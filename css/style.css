@@ -1,0 +1,288 @@
+@charset "UTF-8";
+/* 共通部分 */
+body {
+    font-family: 'Noto Sans JP', sans-serif;
+    background: #F0f0f0;
+    font-size: 16px;
+    color: #333333;
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+}
+
+h1 {
+    font-size: 35px;
+}
+
+p {
+    line-height: 2;
+    font-weight: 500;
+}
+
+a:hover {
+    opacity: 0.5;
+}
+
+.wrapper {
+    max-width: 1100px;
+    margin: 120px auto 0;
+    padding: 0 4%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.wrapper h2 {
+    font-size: 30px;
+    padding-bottom: 40px;
+    margin-bottom: 40px;
+    position: relative;
+}
+
+.wrapper h2 span {
+    display: block;
+    font-size: 14px;
+    margin-top: 20px;
+}
+
+.wrapper h2 ::after {
+    content: "";
+    display: block;
+    width: 40px;
+    height: 1px;
+    background-color: #707070;;
+    position: absolute;
+    bottom: 0;
+}
+
+/* -- HEADER-- */
+.logo {
+    font-size: 40px;
+    margin-left: 40px;
+}
+
+.main-nav {
+    display: flex;
+    font-size: 18px;
+    font-weight: 500;
+    gap: 40px;
+    margin-left: 80px;
+}
+
+.page-header {
+    display: flex;
+    height: 70px;
+    align-items: center;
+    font-weight: 700;
+    background-color: #FFFFFF;
+}
+
+
+/* -- TOP-- */
+.top {
+    background-image: url(../img/kv.png);
+    background-size: cover;
+    height: 46vw;
+    position: relative;
+}
+.top-text {
+    position: absolute;
+    right: 38px;
+    bottom: 40px;
+    background-color: #00000091;
+    width: 388px;
+    color: #FFFFFF;
+    padding: 20px;
+}
+
+.top-text h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.top-text p {
+    font-weight: 500;
+}
+
+
+/* -- NEWS--  */
+.list-news {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.box h3 {
+    padding-top: 20px;
+}
+
+.date {
+    font-size: 14px;
+}
+
+.title {
+    font-size: 14px;
+    background-color: #333333;
+    color: #FFFFFF;
+    width: 62px;
+    text-align: center;
+
+}
+
+.box {
+    justify-content: space-between;
+    position: relative;
+    width: calc((100% - 160px) / 3);
+}
+
+.box:not(:last-child)::after {
+    content: "";
+    display: inline-block;
+    width: 1px;
+    height: 100%;
+    background-color: #707070;;
+    position: absolute;
+    top: 0;
+    right: -40px;
+}
+
+.news-text {
+    width: 100%;
+}
+
+.all-box {
+    display: flex;
+    gap: 80px;
+    flex-wrap: wrap;
+}
+
+
+/* -- ABOUT-- */
+.about-text {
+    width: 40%;
+}
+.about img {
+    width: 55%;
+}
+
+
+/* -- STUDIO--  */
+.studio-text {
+    width: 40%;
+}
+
+.studio img {
+    width: 55%;
+}
+
+
+/* -- COMPANY --*/
+.company {
+    align-items: center;
+    padding-bottom: 120px;
+}
+
+.company-text {
+    width: 55%;
+    background-color: #FFFFFF;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    padding-left: 6%;
+    padding-right: 8%;
+}
+
+.company img {
+    width: 50%;
+    height: 57%;
+    margin-left: -5%;
+}
+
+
+/* -- FOOTER -- */
+footer {
+    height: 100px;
+    text-align: center;
+    line-height: 100px;
+    background-color: #FFFFFF;
+}
+footer small {
+    font-size: 14px;
+}
+
+
+
+/* -- モバイル版 -- */
+@media (max-width: 900px) {
+    .wrapper {
+        flex-direction: column;
+        margin-top: 80px;
+    }
+    .wrapper.studio {
+        flex-direction: column-reverse;
+    }
+
+    /* -- HEADER -- */
+    .page-header {
+        height: auto;
+        flex-direction: column;
+        align-items: start;
+        padding: 5px 0;
+    }
+    .logo {
+        margin-left: 20px;
+    }
+
+    .main-nav {
+        font-size: 16px;
+        margin-left: 20px;
+        margin-top: 14px;
+        gap: 20px;
+    }
+    .top {
+        height: 170vw;
+        background-position: center;
+    }
+    .top-text {
+        bottom: 20px;
+        width: calc(100% - 40px);
+        right: 20px;
+    }
+
+    /* -- NEWS -- */
+    .all-box {
+        flex-direction: column;
+    }
+
+    .box {
+    width: 100%;
+    }
+
+    .box:not(:last-child)::after {
+        display: none;
+    }
+
+    /* -- ABOUT -- */
+    .about-text, .about img, .studio-text, .studio img, .company-text, .company img {
+        width: 100%;
+    }
+    .about-text p,  .studio-text p{
+        margin-bottom: 40px;
+    }
+    
+
+    /* -- STUDIO -- */
+
+    /* -- COMPANY -- */
+    .company-text {
+        margin-bottom: initial;
+        padding-top: 80px;
+        padding-bottom: 80px;
+    }
+
+    .company img {
+        margin-left: initial;
+    }
+
+}
